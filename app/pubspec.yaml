@@ -22,7 +22,6 @@ dependencies:
   supabase_flutter: ^2.5.11
 
   # UI / tema
-  google_fonts: ^6.2.1
   cupertino_icons: ^1.0.8
 
   # Mídia
@@ -44,5 +43,20 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-  # Nenhum asset local ainda: ícones vêm do Material Icons e imagens (banners,
-  # avatares, fotos de chamado) são sempre remotas via Supabase Storage.
+  # Ícones vêm do Material Icons e imagens (banners, avatares, fotos de
+  # chamado) são sempre remotas via Supabase Storage. A única fonte local é a
+  # Manrope (variable font), embutida para não depender de fonts.gstatic.com
+  # em runtime.
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope-Variable.ttf
+          weight: 400
+        - asset: assets/fonts/Manrope-Variable.ttf
+          weight: 500
+        - asset: assets/fonts/Manrope-Variable.ttf
+          weight: 600
+        - asset: assets/fonts/Manrope-Variable.ttf
+          weight: 700
+        - asset: assets/fonts/Manrope-Variable.ttf
+          weight: 800

@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 import 'app_colors.dart';
 
@@ -34,14 +33,15 @@ class AppTheme {
 
   static ThemeData _base(ColorScheme scheme, Brightness brightness) {
     final bool isDark = brightness == Brightness.dark;
-    final TextTheme textTheme = GoogleFonts.manropeTextTheme(
-      isDark ? ThemeData.dark().textTheme : ThemeData.light().textTheme,
-    );
+    final TextTheme textTheme =
+        (isDark ? ThemeData.dark().textTheme : ThemeData.light().textTheme)
+            .apply(fontFamily: 'Manrope');
 
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
       brightness: brightness,
+      fontFamily: 'Manrope',
       scaffoldBackgroundColor:
           isDark ? AppColors.surfaceDark : AppColors.graphite50,
       textTheme: textTheme,
