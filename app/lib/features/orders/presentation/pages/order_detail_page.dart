@@ -9,6 +9,7 @@ import '../../../../core/utils/formatters.dart';
 import '../../../../core/widgets/error_view.dart';
 import '../../../../core/widgets/order_status_chip.dart';
 import '../../../../core/widgets/primary_button.dart';
+import '../../../categories/presentation/widgets/category_label.dart';
 import '../../domain/entities/order_entity.dart';
 import '../../domain/entities/service_image_entity.dart';
 import '../providers/order_providers.dart';
@@ -53,8 +54,8 @@ class _OrderDetailBody extends ConsumerWidget {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             Expanded(
-              child: Text(
-                order.categoryName ?? 'Chamado',
+              child: CategoryLabel(
+                categoryId: order.categoryId,
                 style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800),
               ),
             ),

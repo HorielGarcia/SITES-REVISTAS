@@ -44,6 +44,5 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-  assets:
-    - assets/images/
-    - assets/icons/
+  # Nenhum asset local ainda: ícones vêm do Material Icons e imagens (banners,
+  # avatares, fotos de chamado) são sempre remotas via Supabase Storage.
