@@ -1,0 +1,9 @@
+-- Local dev seed data.
+--
+-- Category data is already inserted by the migration
+-- supabase/migrations/20260101000030_seed_categories.sql, so `supabase db reset`
+-- (which runs all migrations and then this file) already has the 16
+-- categories available. This file is intentionally left as a place to add
+-- extra local-only fixtures (test users, sample orders, etc.) later; none
+-- are defined yet since this project ships with real schema/RLS but no
+-- fake data.
