@@ -23,7 +23,7 @@ final FutureProvider<List<Category>> emergencyCategoriesProvider = FutureProvide
   return ref.watch(categoryRepositoryProvider).fetchEmergencyCategories();
 });
 
-final FutureProvider.family<Category?, String> categoryByIdProvider =
+final categoryByIdProvider =
     FutureProvider.family<Category?, String>((ref, id) {
   return ref.watch(categoryRepositoryProvider).fetchById(id);
 });

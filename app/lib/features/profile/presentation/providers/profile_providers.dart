@@ -7,7 +7,7 @@ class UpdateProfileController extends AsyncNotifier<void> {
   @override
   Future<void> build() async {}
 
-  Future<bool> update(Profile profile) async {
+  Future<bool> updateProfile(Profile profile) async {
     state = const AsyncValue.loading();
     state = await AsyncValue.guard(() => ref.read(authRepositoryProvider).updateProfile(profile));
     if (!state.hasError) {

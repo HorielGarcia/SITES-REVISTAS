@@ -6,7 +6,6 @@ import '../../../../core/theme/app_colors.dart';
 import '../../../../core/utils/formatters.dart';
 import '../../../../core/widgets/error_view.dart';
 import '../../../../core/widgets/primary_button.dart';
-import '../../../orders/presentation/providers/order_providers.dart';
 import '../../../quotes/domain/entities/quote_entity.dart';
 import '../../../quotes/presentation/providers/quote_providers.dart';
 import '../../domain/repositories/payment_repository.dart';

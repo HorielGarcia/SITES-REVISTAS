@@ -15,7 +15,7 @@ final Provider<ReviewRepository> reviewRepositoryProvider = Provider<ReviewRepos
   return ReviewRepositoryImpl(ref.watch(reviewRemoteDataSourceProvider));
 });
 
-final FutureProvider.family<Review?, String> reviewForOrderProvider =
+final reviewForOrderProvider =
     FutureProvider.family<Review?, String>((ref, orderId) {
   return ref.watch(reviewRepositoryProvider).fetchForOrder(orderId);
 });

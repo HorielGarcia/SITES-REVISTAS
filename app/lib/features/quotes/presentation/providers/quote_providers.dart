@@ -14,7 +14,7 @@ final Provider<QuoteRepository> quoteRepositoryProvider = Provider<QuoteReposito
   return QuoteRepositoryImpl(ref.watch(quoteRemoteDataSourceProvider));
 });
 
-final StreamProvider.family<List<Quote>, String> quotesForOrderProvider =
+final quotesForOrderProvider =
     StreamProvider.family<List<Quote>, String>((ref, orderId) {
   return ref.watch(quoteRepositoryProvider).watchQuotesForOrder(orderId);
 });

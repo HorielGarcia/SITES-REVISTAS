@@ -15,12 +15,12 @@ final Provider<ChatRepository> chatRepositoryProvider = Provider<ChatRepository>
   return ChatRepositoryImpl(ref.watch(chatRemoteDataSourceProvider));
 });
 
-final FutureProvider.family<ChatRoom?, String> chatRoomForOrderProvider =
+final chatRoomForOrderProvider =
     FutureProvider.family<ChatRoom?, String>((ref, orderId) {
   return ref.watch(chatRepositoryProvider).fetchRoomForOrder(orderId);
 });
 
-final StreamProvider.family<List<ChatMessage>, String> chatMessagesProvider =
+final chatMessagesProvider =
     StreamProvider.family<List<ChatMessage>, String>((ref, chatRoomId) {
   return ref.watch(chatRepositoryProvider).watchMessages(chatRoomId);
 });

@@ -23,18 +23,18 @@ final FutureProvider<List<Professional>> topRatedProfessionalsProvider = FutureP
   return ref.watch(professionalRepositoryProvider).fetchTopRated(limit: 12);
 });
 
-final FutureProvider.family<List<Professional>, String> professionalsByCategoryProvider =
+final professionalsByCategoryProvider =
     FutureProvider.family<List<Professional>, String>((ref, categoryId) {
   return ref.watch(professionalRepositoryProvider).fetchByCategory(categoryId);
 });
 
-final FutureProvider.family<List<Professional>, String> searchProfessionalsProvider =
+final searchProfessionalsProvider =
     FutureProvider.family<List<Professional>, String>((ref, query) {
   if (query.trim().isEmpty) return Future.value(const []);
   return ref.watch(professionalRepositoryProvider).search(query.trim());
 });
 
-final FutureProvider.family<Professional?, String> professionalByIdProvider =
+final professionalByIdProvider =
     FutureProvider.family<Professional?, String>((ref, profileId) {
   return ref.watch(professionalRepositoryProvider).fetchById(profileId);
 });

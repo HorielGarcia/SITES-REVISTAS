@@ -15,7 +15,7 @@ final Provider<PaymentRepository> paymentRepositoryProvider = Provider<PaymentRe
   return PaymentRepositoryImpl(ref.watch(paymentRemoteDataSourceProvider));
 });
 
-final FutureProvider.family<Payment?, String> paymentForOrderProvider =
+final paymentForOrderProvider =
     FutureProvider.family<Payment?, String>((ref, orderId) {
   return ref.watch(paymentRepositoryProvider).fetchForOrder(orderId);
 });

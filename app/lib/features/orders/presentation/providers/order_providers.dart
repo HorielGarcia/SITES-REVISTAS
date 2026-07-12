@@ -37,12 +37,12 @@ final Provider<List<Order>> historyOrdersProvider = Provider<List<Order>>((ref) 
   return orders.where((o) => o.status.isHistorical).toList();
 });
 
-final StreamProvider.family<Order?, String> orderByIdStreamProvider =
+final orderByIdStreamProvider =
     StreamProvider.family<Order?, String>((ref, orderId) {
   return ref.watch(orderRepositoryProvider).watchOrderById(orderId);
 });
 
-final FutureProvider.family<List<ServiceImage>, String> serviceImagesProvider =
+final serviceImagesProvider =
     FutureProvider.family<List<ServiceImage>, String>((ref, orderId) {
   return ref.watch(orderRepositoryProvider).fetchServiceImages(orderId);
 });

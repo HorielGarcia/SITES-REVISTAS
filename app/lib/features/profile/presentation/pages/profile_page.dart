@@ -53,7 +53,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
 
   Future<void> _save(Profile profile) async {
     if (!(_formKey.currentState?.validate() ?? false)) return;
-    final bool ok = await ref.read(updateProfileControllerProvider.notifier).update(
+    final bool ok = await ref.read(updateProfileControllerProvider.notifier).updateProfile(
           profile.copyWith(fullName: _nameController.text.trim(), phone: _phoneController.text.trim()),
         );
     if (ok && mounted) {
